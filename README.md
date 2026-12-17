@@ -77,28 +77,6 @@ width="2000"
  src="https://i.pinimg.com/originals/55/01/60/5501609ee45d514d1f2c4a63502045e2.gif" alt="GIF">
 
 ---
-snake:
-
-<img src="https://raw.githubusercontent.com/GabrielTechnologySolutions
-/GabrielTechnologySolutions
-/output/snake.svg" alt="Snake animation" />
-
-###
-pacman:
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabrielTechnologySolutions
-/GabrielTechnologySolutions
-/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GabrielTechnologySolutions
-/GabrielTechnologySolutions
-/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/GabrielTechnologySolutions
-/GabrielTechnologySolutions
-/output/pacman-contribution-graph.svg">
-</picture>
-
-###
 
 ---
 
