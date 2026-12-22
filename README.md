@@ -6,7 +6,8 @@
 
 I’m a developer who enjoys learning, building practical solutions, and improving my skills through real projects.
 
-    I am a beginner in the information technology field , I am an enthusiast of programming and technology, constantly learning and evolving. My purpose is to develop technological solutions that make life easier for people, support businesses, and transform challenges into opportunities. I believe that technology—combined with creativity, dedication, and wisdom—has the power to change the world. I am on this journey with perseverance, determination, and a sincere desire to learn, grow, and make a difference.
+    Software Development | Web Development | Programming | Technology and Innovation | Digital Solutions | Software Engineering | Application Development | problem solving
+
 
 ----
 GitHub Statistics & Programming Language Statistics
